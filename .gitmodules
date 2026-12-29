@@ -1,3 +1,4 @@
 [submodule ".vendor/esphome"]
 	path = .vendor/esphome
+	branch = add-neokey1x4
 	url = https://github.com/EvanC-Au/esphome
