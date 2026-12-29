@@ -7,6 +7,8 @@ Presents as 4 RGB lights and 4 buttons, all of which can optionally be made inte
 Found in the ***add-neokey1x4*** branch of my esphome repo fork at:  
 https://github.com/EvanC-Au/esphome/tree/add-neokey1x4/esphome/components/neokey1x4
 
+Mostly vibe coded with Claude but LGTM 🤷‍♂️
+
 ## Basic usage 
 
 ### Load the external component
