@@ -30,8 +30,9 @@ ota:
 
 external_components:
   - source:
-      type: local
-      path: esphome/esphome/components
+      type: git
+      url: https://github.com/EvanC-Au/esphome/
+      ref: add-neokey1x4
     components: [neokey1x4]
 
 i2c:
