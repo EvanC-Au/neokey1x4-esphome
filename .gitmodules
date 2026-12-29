@@ -1,0 +1,3 @@
+[submodule ".vendor/esphome"]
+	path = .vendor/esphome
+	url = https://github.com/EvanC-Au/esphome
